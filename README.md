@@ -15,7 +15,7 @@ A new case every day. You get a list of suspects and a few clues, and each clue 
 ## More to solve
 
 - [A 300-name elimination puzzle](https://funbydefault.github.io/murder-mystery-puzzles/), free to solve online or print.
-- [How to solve elimination puzzles](https://funbydefault.github.io/murder-mystery-puzzles/how-to-solve-elimination-puzzles.html): seven tips and a 12-name practice puzzle.
+- [How to solve elimination puzzles](https://funbydefault.github.io/murder-mystery-puzzles/how-to-solve-elimination-puzzles.html): eight tips and a 12-name practice puzzle.
 - [The Killer's Initial](https://funbydefault.itch.io/the-killers-initial): 30 linked cases, a final case and a large-print PDF, $5.99.
 
 Made by FunByDefault. The stories, puzzles and code were made with the help of AI.
